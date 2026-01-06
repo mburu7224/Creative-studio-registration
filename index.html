@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>VisionFlow Registration</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="auth-container">
+    <div class="auth-card" id="reg-box">
+        <h2>VisionFlow Registration</h2>
+        <p>Join the Creator Network</p>
+        
+        <input type="text" id="reg-studio" placeholder="Studio / Business Name">
+        <input type="email" id="reg-email" placeholder="Email Address">
+        <input type="password" id="reg-pass" placeholder="Create Password">
+        
+        <button class="btn-primary" id="do-register">Generate My Studio ID</button>
+        <p>Already registered? <a href="#">Login here</a></p>
+    </div>
+
+    <div class="auth-card hidden" id="success-box">
+        <h2 style="color: #ffcc33;">Success!</h2>
+        <p>Your unique <strong>Studio ID</strong> is:</p>
+        <div class="id-badge" id="display-id"></div>
+        <p class="warning-text">Important: Give this ID to your clients. They MUST enter it so you can receive their requests.</p>
+        <button class="btn-primary" onclick="location.reload()">Register Another</button>
+    </div>
+</div>
+    <script type="module" src="./script.js"></script>
+
+  </body>
+  
+</html>
